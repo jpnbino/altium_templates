@@ -9,7 +9,7 @@ Project contains templates for [**Altium Designer Software**](https://www.altium
 Various templates are covered.
 
 * Project : Defines how project sources, pages, parameters and notations should be organized.
-* Stamp : Describes a page model for each schematic page.
+* Stamp : Describes a page model for each schematic page. ( the archive name ending in ENG stands for english and PT for portuguese).
 * BOM : Describes a template for a BOM list which is automatically fulfilled when BOM is generated through software.
 
 ---
