@@ -12,7 +12,6 @@ Various templates are covered.
 * Stamp : Describes a page model for each schematic page.
 * BOM : Describes a template for a BOM list which is automatically fulfilled when BOM is generated through software.
 
-
 ---
 
 ## Who do I talk to
