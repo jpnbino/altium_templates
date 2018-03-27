@@ -1,6 +1,7 @@
 # Altium Template Project
 
 Project contains templates for [**Altium Designer Software**](https://www.altium.com/), but can be updated to any PCB design software (Take look at the pdf if you don't have Altium installed or download the trial version for free). The templates can be used to facilitate project organization and documentation for a single person or a work team.
+
 ---
 
 ## Which are the templates?
